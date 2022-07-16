@@ -1,9 +1,9 @@
 # [Home](https://github.com/G-Nck/Silent_Raid/wiki)
 
-# 🚀 [개발 보고](https://github.com/G-Nck/Silent_Raid/wiki/Develop-Report)
+# 🚀 개발 보고
 
 
-# 📑 [패치 노트](https://github.com/G-Nck/Silent_Raid/wiki/Patch-Note)
+# 📑 패치 노트
 
 * [1.1.0 Patch Note](https://github.com/G-Nck/Silent_Raid/wiki/Patch-Note-%231.1.0-alpha)
 * [1.0.2 Patch Note](https://github.com/G-Nck/Silent_Raid/wiki/Patch-Note-%231.0.2)
